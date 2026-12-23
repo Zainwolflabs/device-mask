@@ -10,6 +10,7 @@
 - 系统要求：已 Root 的 Android（KernelSU 或 Magisk）+ LSPosed，Android 10 及以上
 - 下载：[最新版本](https://github.com/ZainWolfLabs/device-mask/releases/latest)（[全部版本](https://github.com/ZainWolfLabs/device-mask/releases)）
 - 源码：https://github.com/ZainWolfLabs/device-mask
+- Telegram 频道：[Wolf eSIM](https://t.me/wolfesim)
 
 ## v1.0.44 更新内容
 

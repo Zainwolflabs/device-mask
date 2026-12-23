@@ -14,6 +14,7 @@ hardware, SIM and system values are never changed.
 - Current version: **1.0.44** (versionCode 85)
 - Hook version: **0.4.9** (the LSPosed module marker)
 - Requires: rooted Android (KernelSU or Magisk) + LSPosed, Android 10+
+- Telegram channel: [Wolf eSIM](https://t.me/wolfesim)
 
 ## What's new in v1.0.44
 
