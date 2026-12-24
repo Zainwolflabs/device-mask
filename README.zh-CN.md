@@ -11,6 +11,7 @@
 - 下载：[最新版本](https://github.com/ZainWolfLabs/device-mask/releases/latest)（[全部版本](https://github.com/ZainWolfLabs/device-mask/releases)）
 - 源码：https://github.com/ZainWolfLabs/device-mask
 - Telegram 频道：[Wolf eSIM](https://t.me/wolfesim)
+- 24/7 支持：[发送支持消息](https://muse.ai/s/support-admin-panel-fz7iixrxo1xy1xp/-bmM41PwbC_xQPhbuflHisZNym8m22vAG4dj97gPkJg)
 
 ## v1.0.44 更新内容
 
