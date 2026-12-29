@@ -17,6 +17,8 @@ hardware, SIM and system values are never changed.
 - Telegram channel: [Wolf eSIM](https://t.me/wolfesim)
 - 24/7 Support: [Send a support message](https://muse.ai/s/support-admin-panel-fz7iixrxo1xy1xp/-bmM41PwbC_xQPhbuflHisZNym8m22vAG4dj97gPkJg)
 
+> **Support note:** Please ignore the old support button inside the app. For help, use our Telegram channel or the 24/7 support link above.
+
 ## What's new in v1.0.44
 
 - Diagnose now shows the true, accurate status with clear wording

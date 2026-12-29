@@ -13,6 +13,8 @@
 - Telegram 频道：[Wolf eSIM](https://t.me/wolfesim)
 - 24/7 支持：[发送支持消息](https://muse.ai/s/support-admin-panel-fz7iixrxo1xy1xp/-bmM41PwbC_xQPhbuflHisZNym8m22vAG4dj97gPkJg)
 
+> **支持提示：** 请忽略应用内旧的支持按钮。如需帮助，请使用我们的 Telegram 频道或上方 24/7 支持链接。
+
 ## v1.0.44 更新内容
 
 - Diagnose 现在会以清晰的措辞显示真实、准确的状态
