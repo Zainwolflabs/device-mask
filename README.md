@@ -2,6 +2,9 @@
 
 # Device Mask
 
+![Device Mask v1.0.44 — Now at ZainWolfLabs](screenshots/banner.webp)
+
+
 **Device Mask** is an LSPosed module that lets selected apps see a different
 device identity — model, manufacturer, country, operator, timezone, EID and
 SIM details — while the real device stays untouched. With 1068 devices and
@@ -18,6 +21,25 @@ hardware, SIM and system values are never changed.
 - 24/7 Support: [Send a support message](https://muse.ai/s/support-admin-panel-fz7iixrxo1xy1xp/-bmM41PwbC_xQPhbuflHisZNym8m22vAG4dj97gPkJg)
 
 > **Support note:** Please ignore the old support button inside the app. For help, use our Telegram channel or the 24/7 support link above.
+
+## Status & Checker
+
+| Check | Status |
+| --- | --- |
+| Current version | **v1.0.44** |
+| Module | **LSPosed** |
+| Device models | **1068** |
+| Countries | **220** |
+| Timezones | **301** |
+| Support | **Telegram + 24/7 support link above** |
+
+### Enabled options you can control
+
+- Device model, manufacturer, brand, fingerprint and codename
+- Country, operator, timezone and GPS
+- EID / eSIM support display
+- SIM details per SIM
+- IMEI, MAC address, WebView user-agent and more, each with its own on/off switch
 
 ## What's new in v1.0.44
 
