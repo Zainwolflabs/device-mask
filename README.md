@@ -24,22 +24,29 @@ hardware, SIM and system values are never changed.
 
 ## Status & Checker
 
+🟢 **Green dot = working** · 🔴 **Red dot = not working**
+
 | Check | Status |
 | --- | --- |
-| Current version | **v1.0.44** |
-| Module | **LSPosed** |
-| Device models | **1068** |
-| Countries | **220** |
-| Timezones | **301** |
-| Support | **Telegram + 24/7 support link above** |
+| 🟢 Current version | **v1.0.44** |
+| 🟢 Module | **LSPosed** |
+| 🟢 Device models | **1068** |
+| 🟢 Countries | **220** |
+| 🟢 Timezones | **301** |
+| 🟢 Telegram support | **Wolf eSIM channel** |
+| 🟢 24/7 support link | **On this GitHub page** |
+| 🔴 Support button inside app | **Old button — please ignore it** |
+| 🔴 Premium backend | **Old backend not connected** |
 
-### Enabled options you can control
+### Options status
 
-- Device model, manufacturer, brand, fingerprint and codename
-- Country, operator, timezone and GPS
-- EID / eSIM support display
-- SIM details per SIM
-- IMEI, MAC address, WebView user-agent and more, each with its own on/off switch
+- 🟢 **Device model** — model, manufacturer, brand, fingerprint and codename
+- 🟢 **Country & operator** — country profile and operator options
+- 🟢 **Timezone & GPS** — location profile options
+- 🟢 **EID / eSIM** — eSIM support display
+- 🟢 **SIM details** — per-SIM options
+- 🟢 **More identity options** — IMEI, MAC address, WebView user-agent and more, each with its own on/off switch
+- 🔴 **Support inside app** — use Telegram or the 24/7 support link above
 
 ## What's new in v1.0.44
 
